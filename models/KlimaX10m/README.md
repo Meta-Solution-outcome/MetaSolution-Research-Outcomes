@@ -3,7 +3,7 @@
 | 항목 | 내용 |
 |---|---|
 | 담당 기관 | 경북대학교 |
-| 문의 | 이 저장소의 [Issues](https://github.com/Meta-Solution-outcome/MetaSolution-Research-Outcomes/issues)에 남겨 주세요 (제목에 모형명 KlimaX10m 을 적어 주세요) |
+| 문의 |
 | 단계 | 강수 예측 |
 | 버전 | ver 1.0 |
 | 구현 | Python 3.9 · PyTorch 2.2 (Windows 실행파일로 운용) |
